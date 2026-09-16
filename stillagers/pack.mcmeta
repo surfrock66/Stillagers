@@ -1,11 +1,11 @@
 {
   "pack": {
-    "pack_format": 107.1,
+    "pack_format": 121.0,
     "min_format": 4,
-    "max_format": [107, 1],
+    "max_format": [121, 0],
     "supported_formats": {
       "min_inclusive": 4,
-      "max_inclusive": 107.1
+      "max_inclusive": 121.0
     },
     "description": [
       {
@@ -57,7 +57,7 @@
         }
       },
       {
-        "directory": "v101.1-107.1",
+        "directory": "v101.1-121.0",
         "min_format": [101, 1],
         "max_format": 9999999,
         "formats": {

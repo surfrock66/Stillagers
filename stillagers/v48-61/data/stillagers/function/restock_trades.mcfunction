@@ -1,4 +1,4 @@
-# Desc: Checks for villagers of profession "armorer" and enables their AI long enough for them to restock, then re-disables it.
+# Desc: Checks for villagers named "Stillager" and enables their AI long enough for them to restock, then re-disables it.
 #
 # Called by: #minecraft:load
 
